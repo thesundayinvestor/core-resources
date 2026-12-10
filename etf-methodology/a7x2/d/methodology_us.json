@@ -659,20 +659,9 @@
       "methodology_group_order": 2,
       "sector_adjust": true,
       "metric_category_weight_us": 0.075,
-      "metric_weight_in_category_us": 0.39,
-      "metric_weight_net_us": 0.02925,
+      "metric_weight_in_category_us": 0.4,
+      "metric_weight_net_us": 0.03,
       "notes": "Margin improvement"
-    },
-    {
-      "methodology_display_name": "Consensus Analyst Rating",
-      "methodology_group": 10,
-      "methodology_group_label": "Sentiment",
-      "methodology_group_order": 1,
-      "sector_adjust": false,
-      "metric_category_weight_us": 0.075,
-      "metric_weight_in_category_us": 0.01,
-      "metric_weight_net_us": 0.00075,
-      "notes": "The implied consensus Wall Street Analyst rating on a 0-10 scale based on current holdings."
     }
   ]
 }
