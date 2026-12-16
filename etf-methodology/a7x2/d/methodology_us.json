@@ -1,7 +1,7 @@
 ﻿{
   "methodology": "ETF Rankings - U.S. Ranking Methodology",
   "region": "US",
-  "as_of_date": "2026-12-15",
+  "as_of_date": "2026-12-16",
   "metrics": [
     {
       "methodology_display_name": "Expense Ratio",
@@ -312,25 +312,14 @@
       "notes": "The ETF's total years of dividend payments."
     },
     {
-      "methodology_display_name": "1Y Historical Gross Profit Growth",
-      "methodology_group": 7,
-      "methodology_group_label": "Growth",
-      "methodology_group_order": 1,
-      "sector_adjust": true,
-      "metric_category_weight_us": 0.1,
-      "metric_weight_in_category_us": 0.05,
-      "metric_weight_net_us": 0.005,
-      "notes": "The weighted average historical one-year gross profit growth rate based on current holdings."
-    },
-    {
       "methodology_display_name": "5Y Historical Revenue Growth",
       "methodology_group": 7,
       "methodology_group_label": "Growth",
       "methodology_group_order": 2,
       "sector_adjust": true,
       "metric_category_weight_us": 0.1,
-      "metric_weight_in_category_us": 0.05,
-      "metric_weight_net_us": 0.005,
+      "metric_weight_in_category_us": 0.1,
+      "metric_weight_net_us": 0.01,
       "notes": "The weighted average historical five-year revenue growth rate based on current holdings."
     },
     {
@@ -362,8 +351,8 @@
       "methodology_group_order": 5,
       "sector_adjust": true,
       "metric_category_weight_us": 0.1,
-      "metric_weight_in_category_us": 0.05,
-      "metric_weight_net_us": 0.005,
+      "metric_weight_in_category_us": 0.15,
+      "metric_weight_net_us": 0.015,
       "notes": "The weighted average next-year revenue growth rate based on current holdings."
     },
     {
@@ -373,8 +362,8 @@
       "methodology_group_order": 6,
       "sector_adjust": true,
       "metric_category_weight_us": 0.1,
-      "metric_weight_in_category_us": 0.15,
-      "metric_weight_net_us": 0.015,
+      "metric_weight_in_category_us": 0.1,
+      "metric_weight_net_us": 0.01,
       "notes": "The weighted average next-three-year revenue growth rate based on current holdings."
     },
     {
@@ -384,8 +373,8 @@
       "methodology_group_order": 7,
       "sector_adjust": true,
       "metric_category_weight_us": 0.1,
-      "metric_weight_in_category_us": 0.1,
-      "metric_weight_net_us": 0.01,
+      "metric_weight_in_category_us": 0.05,
+      "metric_weight_net_us": 0.005,
       "notes": "The weighted average historical five-year earnings per share growth rate based on current holdings."
     },
     {
@@ -395,8 +384,8 @@
       "methodology_group_order": 8,
       "sector_adjust": true,
       "metric_category_weight_us": 0.1,
-      "metric_weight_in_category_us": 0.1,
-      "metric_weight_net_us": 0.01,
+      "metric_weight_in_category_us": 0.05,
+      "metric_weight_net_us": 0.005,
       "notes": "The weighted average historical three-year earnings per share growth rate based on current holdings."
     },
     {
@@ -428,9 +417,20 @@
       "methodology_group_order": 11,
       "sector_adjust": true,
       "metric_category_weight_us": 0.1,
-      "metric_weight_in_category_us": 0.1,
-      "metric_weight_net_us": 0.01,
+      "metric_weight_in_category_us": 0.05,
+      "metric_weight_net_us": 0.005,
       "notes": "The weighted average next-three-year earnings per share growth rate based on current holdings."
+    },
+    {
+      "methodology_display_name": "5Y Historical Net Income Growth",
+      "methodology_group": 7,
+      "methodology_group_label": "Growth",
+      "methodology_group_order": 0,
+      "sector_adjust": true,
+      "metric_category_weight_us": 0.1,
+      "metric_weight_in_category_us": 0.05,
+      "metric_weight_net_us": 0.005,
+      "notes": "The weighted average historical five-year net income growth rate based on current holdings."
     },
     {
       "methodology_display_name": "Next-Year Implied Margin Contribution",
@@ -662,6 +662,17 @@
       "metric_weight_in_category_us": 0.4,
       "metric_weight_net_us": 0.03,
       "notes": "Margin improvement"
+    },
+    {
+      "methodology_display_name": "",
+      "methodology_group": 0,
+      "methodology_group_label": "",
+      "methodology_group_order": 0,
+      "sector_adjust": false,
+      "metric_category_weight_us": 0.1,
+      "metric_weight_in_category_us": 0.05,
+      "metric_weight_net_us": 0.005,
+      "notes": "growth stats constrained to -0.5 to 0.5"
     }
   ]
 }
