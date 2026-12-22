@@ -164,8 +164,8 @@
       "methodology_group_order": 2,
       "sector_adjust": true,
       "metric_category_weight_us": 0.125,
-      "metric_weight_in_category_us": 0.3,
-      "metric_weight_net_us": 0.0375,
+      "metric_weight_in_category_us": 0.25,
+      "metric_weight_net_us": 0.03125,
       "notes": "The one-year forward P/E ratio based on current holdings (harmonic average)."
     },
     {
@@ -175,8 +175,8 @@
       "methodology_group_order": 3,
       "sector_adjust": true,
       "metric_category_weight_us": 0.125,
-      "metric_weight_in_category_us": 0.15,
-      "metric_weight_net_us": 0.01875,
+      "metric_weight_in_category_us": 0.1,
+      "metric_weight_net_us": 0.0125,
       "notes": "The five-year average P/E ratio based on current holdings (harmonic average)."
     },
     {
@@ -186,8 +186,8 @@
       "methodology_group_order": 4,
       "sector_adjust": true,
       "metric_category_weight_us": 0.125,
-      "metric_weight_in_category_us": 0.1,
-      "metric_weight_net_us": 0.0125,
+      "metric_weight_in_category_us": 0.2,
+      "metric_weight_net_us": 0.025,
       "notes": "TTM P/E ratio relative to the five-year average based on current holdings (harmonic average)."
     },
     {
