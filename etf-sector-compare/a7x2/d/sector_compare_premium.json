@@ -2,9 +2,9 @@
   "meta": {
     "tool": "etf-sector-compare",
     "audience": "premium",
-    "as_of_date": "2026-12-29",
+    "as_of_date": "2026-12-30",
     "record_count": 1455,
-    "generated_at": "2026-12-30T08:48:38"
+    "generated_at": "2026-12-31T08:54:01"
   },
   "etfs": [
     {
@@ -15274,20 +15274,20 @@
       }
     },
     {
-      "ticker": "VIDI",
+      "ticker": "AIDI",
       "metrics": {
-        "comm_services_alloc": 0.062837766239271,
-        "cons_disc_alloc": 0.087845713680195,
-        "cons_staples_alloc": 0.052771007735509,
-        "energy_alloc": 0.067924128430645,
-        "financials_alloc": 0.185546254106178,
-        "health_care_alloc": 0.053300837130444,
-        "industrials_alloc": 0.223376072904525,
-        "materials_alloc": 0.06357952739218,
-        "real_estate_alloc": 0.010278690261736,
-        "technology_alloc": 0.167532054678394,
-        "utilities_alloc": 0.025007947440924,
-        "sector_diversification_score": 6.99310162127795
+        "comm_services_alloc": null,
+        "cons_disc_alloc": null,
+        "cons_staples_alloc": null,
+        "energy_alloc": null,
+        "financials_alloc": null,
+        "health_care_alloc": null,
+        "industrials_alloc": null,
+        "materials_alloc": null,
+        "real_estate_alloc": null,
+        "technology_alloc": null,
+        "utilities_alloc": null,
+        "sector_diversification_score": null
       }
     },
     {
@@ -24167,18 +24167,18 @@
     {
       "ticker": "VXF",
       "metrics": {
-        "comm_services_alloc": 0.031252154446982,
-        "cons_disc_alloc": 0.093262714785691,
-        "cons_staples_alloc": 0.028525891890358,
-        "energy_alloc": 0.047576272492427,
-        "financials_alloc": 0.143967751223727,
-        "health_care_alloc": 0.156379393551057,
-        "industrials_alloc": 0.184729888110698,
-        "materials_alloc": 0.038655341203571,
-        "real_estate_alloc": 0.057329580709133,
-        "technology_alloc": 0.199232104402981,
-        "utilities_alloc": 0.019088907183383,
-        "sector_diversification_score": 6.80203866446591
+        "comm_services_alloc": 0.031252186132242,
+        "cons_disc_alloc": 0.093262809340881,
+        "cons_staples_alloc": 0.028524906953143,
+        "energy_alloc": 0.047576320728032,
+        "financials_alloc": 0.143967897186645,
+        "health_care_alloc": 0.156379552097623,
+        "industrials_alloc": 0.184730075400653,
+        "materials_alloc": 0.038655380394614,
+        "real_estate_alloc": 0.057329638833212,
+        "technology_alloc": 0.19923230639613,
+        "utilities_alloc": 0.019088926536832,
+        "sector_diversification_score": 6.8020308598229
       }
     },
     {
