@@ -2,9 +2,9 @@
   "meta": {
     "tool": "etf-sector-compare",
     "audience": "premium",
-    "as_of_date": "2026-12-30",
-    "record_count": 1455,
-    "generated_at": "2026-12-31T08:54:01"
+    "as_of_date": "2026-12-31",
+    "record_count": 1454,
+    "generated_at": "2027-01-01T10:55:05"
   },
   "etfs": [
     {
@@ -24094,23 +24094,6 @@
         "technology_alloc": 0.563514440677287,
         "utilities_alloc": 0,
         "sector_diversification_score": 4.58474571687559
-      }
-    },
-    {
-      "ticker": "VUSE",
-      "metrics": {
-        "comm_services_alloc": 0.085888963119722,
-        "cons_disc_alloc": 0.096713218733373,
-        "cons_staples_alloc": 0.063936416624328,
-        "energy_alloc": 0.022529613435159,
-        "financials_alloc": 0.144174724268015,
-        "health_care_alloc": 0.118330726364258,
-        "industrials_alloc": 0.079006164715107,
-        "materials_alloc": 0.026022018554152,
-        "real_estate_alloc": 0.011002276264047,
-        "technology_alloc": 0.342454724748071,
-        "utilities_alloc": 0.009941153173768,
-        "sector_diversification_score": 6.6534333982742
       }
     },
     {
